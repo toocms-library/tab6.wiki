@@ -58,7 +58,7 @@ ApiTool.post("Index/index") // post方式请求
 ```java
 ApiTool.post("http://xlg-api.uuudoo.com/System/upload")
    .add("folder", "1")
-   .addFile("head", Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q ? result.get(0).getAndroidQToPath() : result.get(0).getCutPath())
+   .addFile("head", result.get(0).getCutPath())
    .asUpload(progress -> { // 上传进度
        progress.getProgress(); // 进度值0-100
    })
@@ -70,7 +70,7 @@ ApiTool.post("http://xlg-api.uuudoo.com/System/upload")
 - 下载
 ```java
 ApiTool.get("http://update.9158.com/miaolive/Miaolive.apk")
-   .asDownload(FileManager.getDownloadPath() + File.separator + System.currentTimeMillis() + ".apk", // 下载文件的路径指定
+   .asDownload(FileManager.getDownloadPath() + File.separator + System.currentTimeMillis() + ".apk", // 指定下载路径
        progress -> { // 下载进度回调
            progress.getProgress(); // 进度值0-100
        })

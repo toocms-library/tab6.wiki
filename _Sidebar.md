@@ -7,3 +7,4 @@
 - [BaseModel使用方法](https://github.com/toocms-library/tab6/wiki/BaseModel%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
 - [BaseFragment使用方法](https://github.com/toocms-library/tab6/wiki/BaseFragment%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
 - [BaseViewModel使用方法](https://github.com/toocms-library/tab6/wiki/BaseViewModel%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
+- [DataBinding使用方法](https://github.com/toocms-library/tab6/wiki/DataBinding%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)

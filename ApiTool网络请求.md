@@ -78,3 +78,13 @@ ApiTool.get("http://update.9158.com/miaolive/Miaolive.apk")
        // 返回下载的文件的绝对路径
    })
 ```
+- 传参的另一种方式
+```java
+HttpParams params = new HttpParams();
+params.put("m_id", 7);
+params.put("adr_id", 5);
+ApiTool.post("http://hotpotshop-api.uuudoo.com/Center/setDefault")
+  .params(params)
+  .asTooCMSResponse(String.class)
+  .request(s -> ToastUtils.showShort(s));
+```

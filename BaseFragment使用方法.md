@@ -25,6 +25,7 @@ public class HttpFgt extends BaseFgt<FgtToolHttpBinding, HttpViewModel> {
 ```
 2. ViewModel的ID创建
 ```xml
+<?xml version="1.0" encoding="utf-8"?>
 <layout xmlns:android="http://schemas.android.com/apk/res/android">
     <data>
         <!-- 通过variable标签的name属性定义ViewModel在布局文件中的变量名，type属性引用ViewModel的类型 -->

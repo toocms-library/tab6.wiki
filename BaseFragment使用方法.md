@@ -3,22 +3,22 @@
 public class HttpFgt extends BaseFgt<FgtToolHttpBinding, HttpViewModel> {
 
     @Override
-    protected void onFragmentCreated() {    // Fragment创建完毕回调
-        topBar.setTitle("网络请求");    // topBar为标题栏View
+    protected void onFragmentCreated() { // Fragment创建完毕回调
+        topBar.setTitle("网络请求"); // topBar为标题栏View
     }
 
     @Override
-    protected int getLayoutResId() {    // 指定布局文件
+    protected int getLayoutResId() { // 指定布局文件
         return R.layout.fgt_tool_http;
     }
 
     @Override
-    public int getVariableId() {    // 指定ViewModel的变量ID
+    public int getVariableId() { // 指定ViewModel的变量ID
         return BR.httpViewModel;
     }
 
     @Override
-    protected void viewObserver() {     // 观察者更新UI，通过观察ViewModel中定义的SingleLiveEvent变量的数据改变更新UI
+    protected void viewObserver() { // 观察者更新UI，通过观察ViewModel中定义的SingleLiveEvent变量的数据改变更新UI
         viewModel.getUc().setText.observe(this, s -> binding.httpTextview.setText(s));
     }
 }

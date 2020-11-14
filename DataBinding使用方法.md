@@ -24,39 +24,3 @@
             android:text="登录" />
 </layout>
 ```
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-<layout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto">
-
-    <data>
-        
-        <!-- 导入类 -->
-        <import type="com.toocms.tab.binding.viewadapter.recyclerview.LayoutManagers" />
-
-        <import type="com.toocms.tab.binding.viewadapter.recyclerview.LineManagers" />
-
-        <import type="com.toocms.sample.ui.base.TabViewModel" />
-
-        <variable
-            name="tabViewModel"
-            type="TabViewModel" />
-    </data>
-
-    <com.qmuiteam.qmui.widget.QMUIWindowInsetLayout2
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:orientation="vertical">
-
-        <!-- 为RecyclerView设置Adapter以及绑定数据、划线等操作 -->
-        <androidx.recyclerview.widget.RecyclerView
-            itemBinding="@{tabViewModel.itemBinding}"
-            items="@{tabViewModel.tabItems}"
-            layoutManagerFactory="@{LayoutManagers.grid(2)}"
-            lineManagerFactory="@{LineManagers.both()}"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            app:layout_constraintTop_toBottomOf="@id/image" />
-    </com.qmuiteam.qmui.widget.QMUIWindowInsetLayout2>
-</layout>
-```

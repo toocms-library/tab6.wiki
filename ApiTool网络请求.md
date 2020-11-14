@@ -14,7 +14,7 @@ ApiTool.get("Index/index") // get方式请求
    .add("m_id", 7) // 添加参数
    .asTooCMSResponse(Index.class) // 指定要返回的响应对象的类型（二选一，根据接口的返回数据决定）
    .asTooCMSResponseList(User.class) // 指定要返回的响应列表的对象类型（二选一，根据接口的返回数据决定）
-   .observeOn(AndroidSchedulers.mainThread()) // 转换到主线程，如onStart和onFinally中的代码不需要在主线程中回调时可以不调用
+   .observeOn(AndroidSchedulers.mainThread()) // 切换到主线程，如onStart和onFinally中代码不需要在主线程回调时可以不调用
    .onStart(disposable -> {
       // 当请求开始之前的回调，不需要可以不调用该方法
    })
@@ -37,7 +37,7 @@ ApiTool.post("Index/index") // post方式请求
    .add("m_id", 7) // 添加参数
    .asTooCMSResponse(Index.class) // 指定要返回的响应对象的类型（二选一，根据接口的返回数据决定）
    .asTooCMSResponseList(User.class) // 指定要返回的响应列表的对象类型（二选一，根据接口的返回数据决定）
-   .observeOn(AndroidSchedulers.mainThread()) // 转换到主线程，如onStart和onFinally中的代码不需要在主线程中回调时可以不调用
+   .observeOn(AndroidSchedulers.mainThread()) // 切换到主线程，如onStart和onFinally中代码不需要在主线程回调时可以不调用
    .onStart(disposable -> {
       // 当请求开始之前的回调，不需要可以不调用该方法
    })
@@ -60,7 +60,7 @@ ApiTool.post("http://xlg-api.uuudoo.com/System/upload")
    .add("folder", "1")
    .addFile("head", Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q ? result.get(0).getAndroidQToPath() : result.get(0).getCutPath())
    .asUpload(progress -> { // 上传进度
-       uc.setText.setValue(progress.getProgress() + "%");
+       progress.getProgress(); // 进度值0-100
    })
    .asTooCMSResponse(ImageUrl.class)
    .request(imageUrl -> {

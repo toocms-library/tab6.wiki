@@ -2,7 +2,6 @@
 ```
 allprojects {
      repositories {
-        ...
         maven { url "https://jitpack.io" }
     }
 }
@@ -10,9 +9,7 @@ allprojects {
 - 在模块目录下的build.gradle文件的dependencies添加
 ```
 android {
-    ...
     defaultConfig {
-        ...
         dataBinding { enabled = true }  // 启动DataBinding
     }
     compileOptions {    

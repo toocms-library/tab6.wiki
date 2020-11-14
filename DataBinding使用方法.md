@@ -24,3 +24,26 @@
             android:text="登录" />
 </layout>
 ```
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+
+        <import type="com.toocms.sample.R" />
+
+        <variable
+            name="imageViewModel"
+            type="com.toocms.sample.ui.tool.image.ImageViewModel" />
+
+    </data>
+
+        <!-- 异步加载网络图片 -->
+        <ImageView
+            android:id="@+id/image_center"
+            placeholderRes="@{R.drawable.ic_launcher_background}"
+            url="@{imageViewModel.urlCenter}"
+            android:layout_width="100dp"
+            android:layout_height="100dp" />
+</layout>
+```

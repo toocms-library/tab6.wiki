@@ -1,14 +1,5 @@
-## 集成方法
-- [添加Gradle依赖](https://github.com/toocms-library/tab6/wiki/%E6%B7%BB%E5%8A%A0Gradle%E4%BE%9D%E8%B5%96)
-- [集成方法](https://github.com/toocms-library/tab6/wiki/%E9%9B%86%E6%88%90%E6%96%B9%E6%B3%95)
-- [思想概述](https://github.com/toocms-library/tab6/wiki/%E6%80%9D%E6%83%B3%E6%A6%82%E8%BF%B0)
-## 使用方法
-- [BaseActivity使用方法](https://github.com/toocms-library/tab6/wiki/BaseActivity%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
-- [BaseModel使用方法](https://github.com/toocms-library/tab6/wiki/BaseModel%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
-- [BaseFragment使用方法](https://github.com/toocms-library/tab6/wiki/BaseFragment%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
-- [BaseViewModel使用方法](https://github.com/toocms-library/tab6/wiki/BaseViewModel%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
-- [DataBinding使用方法](https://github.com/toocms-library/tab6/wiki/DataBinding%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
-## 工具类
-- [ApiTool网络请求](https://github.com/toocms-library/tab6/wiki/ApiTool%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82)
-- [ImageLoader图片加载](https://github.com/toocms-library/tab6/wiki/ImageLoader%E5%9B%BE%E7%89%87%E5%8A%A0%E8%BD%BD)
-## 控件类
+该版本秉承MVVM开发模式，代表类：[BaseModel](https://github.com/toocms-library/tab6/blob/master/tab/src/main/java/com/toocms/tab/base/BaseModel.java)（Model基类）、[BaseFragment](https://github.com/toocms-library/tab6/blob/master/tab/src/main/java/com/toocms/tab/base/BaseFragment.java)（View基类）、[BaseViewModel](https://github.com/toocms-library/tab6/blob/master/tab/src/main/java/com/toocms/tab/base/BaseViewModel.java)（ViewModel基类）
+### 各类作用域：
+-  BaseModel：主要负责本地数据的存储，基本很少用到
+-  BaseFragment：主要负责对View的初始化以及刷新操作
+-  BaseViewModel：主要负责网络数据请求、收发事件、逻辑处理等操作，并且该类已绑定BaseFragment的生命周期以及动作，例如：onResume、startFragment等

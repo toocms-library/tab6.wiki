@@ -10,5 +10,5 @@
 - [DataBinding使用方法](https://github.com/toocms-library/tab6/wiki/DataBinding%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
 ## 工具类
 - [ApiTool网络请求](https://github.com/toocms-library/tab6/wiki/ApiTool%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82)
-- [ImageLoader图片加载](https://github.com/toocms-library/tab6/wiki/%E5%BC%82%E6%AD%A5%E5%8A%A0%E8%BD%BD%E5%9B%BE%E7%89%87)
+- [ImageLoader图片加载](https://github.com/toocms-library/tab6/wiki/ImageLoader%E5%9B%BE%E7%89%87%E5%8A%A0%E8%BD%BD)
 ## 控件类

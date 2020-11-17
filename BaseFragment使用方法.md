@@ -3,7 +3,7 @@
 public class HttpFgt extends BaseFgt<FgtToolHttpBinding, HttpViewModel> {
 
     @Override
-    protected void onFragmentCreated() { // Fragment创建完毕回调
+    protected void onFragmentCreated() {    // Fragment创建完毕回调
         topBar.setTitle("网络请求"); // topBar为标题栏View
     }
 
@@ -41,4 +41,12 @@ public class HttpFgt extends BaseFgt<FgtToolHttpBinding, HttpViewModel> {
 ```
 3. BaseFragment类必须传入两个泛型参数，ViewDataBinding和BaseViewModel
 4. ViewDataBinding为布局文件自动生成的数据绑定类，[查看具体使用方法](https://www.jianshu.com/p/bd9016418af2)，传入后即可使用binding变量
-5. BaseViewModel则直接传入该类（简单页面）或其子类即可，传入后即可使用viewModel变量
+5. BaseViewModel可直接传入该类（简单页面，避免再创建一个空类）或其子类即可，传入后即可使用viewModel变量
+6. getViewModel回调，该方法是为Fragment指定ViewModel（当不重写该回调时，只能自动处理ViewModel构造函数只有一个Application的情况），一般用于在ViewModel的构造函数不仅仅只有Application时使用，工厂类参考[AppViewModelFactory](https://github.com/toocms-library/tab6/blob/master/app/src/main/java/com/toocms/sample/data/AppViewModelFactory.java)
+```java
+@Override
+protected UserViewModel getViewModel() {
+    AppViewModelFactory factory = AppViewModelFactory.getInstance(TooCMSApplication.getInstance());
+    return new ViewModelProvider(this, factory).get(UserViewModel.class);
+}
+```

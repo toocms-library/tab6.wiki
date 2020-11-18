@@ -12,3 +12,5 @@
 - [ApiTool网络请求](https://github.com/toocms-library/tab6/wiki/ApiTool%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82)
 - [ImageLoader图片加载](https://github.com/toocms-library/tab6/wiki/ImageLoader%E5%9B%BE%E7%89%87%E5%8A%A0%E8%BD%BD)
 ## 控件类
+- [RecyclerView单类型布局](https://github.com/toocms-library/tab6/wiki/RecyclerView%E5%8D%95%E7%B1%BB%E5%9E%8B%E5%B8%83%E5%B1%80)
+- [RecyclerView多类型布局](https://github.com/toocms-library/tab6/wiki/RecyclerView%E5%8D%95%E7%B1%BB%E5%9E%8B%E5%B8%83%E5%B1%80)

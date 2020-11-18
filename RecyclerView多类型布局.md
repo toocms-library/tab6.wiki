@@ -1,6 +1,6 @@
 ## 创建MultiItemViewModel类
 ```java
-public class AdvertItemViewModel extends MultiItemViewModel<MultiLayoutViewModel> { // MultiLayoutViewModel为Fragment的ViewModel
+public class AdvertItemViewModel extends MultiItemViewModel<MultiLayoutViewModel> {
 
      // BannerItem为该类型列表项的实体类，通过构造函数传入
     public ObservableList<BannerItem> bannerItems = new ObservableArrayList<>();

@@ -13,6 +13,7 @@
 - [ImageLoader图片加载](https://github.com/toocms-library/tab6/wiki/ImageLoader%E5%9B%BE%E7%89%87%E5%8A%A0%E8%BD%BD)
 ## 控件类
 - [BaseBottomTabSegmentFragment](https://github.com/toocms-library/tab6/wiki/BaseBottomTabSegmentFragment)
+- [SmartRefreshLayout](https://github.com/toocms-library/tab6/wiki/SmartRefreshLayout)
 - [RecyclerView单类型布局](https://github.com/toocms-library/tab6/wiki/RecyclerView%E5%8D%95%E7%B1%BB%E5%9E%8B%E5%B8%83%E5%B1%80)
 - [RecyclerView多类型布局](https://github.com/toocms-library/tab6/wiki/RecyclerView%E5%A4%9A%E7%B1%BB%E5%9E%8B%E5%B8%83%E5%B1%80)
 - [BaseIndicatorBanner](https://github.com/toocms-library/tab6/wiki/BaseIndicatorBanner)

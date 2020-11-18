@@ -1,4 +1,4 @@
-该类主要用于实现下拉刷新和上拉加载更多功能
+该类主要用于实现下拉刷新和上拉加载更多功能，[更多用法](https://github.com/scwang90/SmartRefreshLayout)
 - DataBinding方式（推荐）
 ```xml
 <?xml version="1.0" encoding="utf-8"?>

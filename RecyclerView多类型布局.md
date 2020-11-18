@@ -1,4 +1,4 @@
-## 创建MultiItemViewModel类
+## 创建类继承MultiItemViewModel
 ```java
 public class AdvertItemViewModel extends MultiItemViewModel<MultiLayoutViewModel> {
 

@@ -11,6 +11,7 @@
 ## 工具类
 - [ApiTool网络请求](https://github.com/toocms-library/tab6/wiki/ApiTool%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82)
 - [ImageLoader图片加载](https://github.com/toocms-library/tab6/wiki/ImageLoader%E5%9B%BE%E7%89%87%E5%8A%A0%E8%BD%BD)
+- [AndroidUtilCode工具集合](https://github.com/Blankj/AndroidUtilCode/blob/master/lib/utilcode/README-CN.md)
 ## 控件类
 - [BaseBottomTabSegmentFragment](https://github.com/toocms-library/tab6/wiki/BaseBottomTabSegmentFragment)
 - [SmartRefreshLayout](https://github.com/toocms-library/tab6/wiki/SmartRefreshLayout)

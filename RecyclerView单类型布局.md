@@ -1,4 +1,4 @@
-## 创建ItemViewModel类
+## 创建类继承ItemViewModel
 ```java
 public class TabItemViewModel extends ItemViewModel<TabViewModel> { // TabViewModel为Fragment的ViewModel
 

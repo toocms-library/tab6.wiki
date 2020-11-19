@@ -22,3 +22,4 @@
 - [FlipNavigationView](https://github.com/toocms-library/tab6/wiki/FlipNavigationView)
 - [BaseSplashActivity](https://github.com/toocms-library/tab6/wiki/BaseSplashActivity)
 - [BaseGuideActivity](https://github.com/toocms-library/tab6/wiki/BaseGuideActivity)
+- [Badge](https://github.com/toocms-library/tab6/wiki/Badge)

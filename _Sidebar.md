@@ -20,3 +20,4 @@
 - [BaseIndicatorBanner](https://github.com/toocms-library/tab6/wiki/BaseIndicatorBanner)
 - [SimpleImageBanner](https://github.com/toocms-library/tab6/wiki/SimpleImageBanner)
 - [FlipNavigationView](https://github.com/toocms-library/tab6/wiki/FlipNavigationView)
+- [BaseSplashActivity](https://github.com/toocms-library/tab6/wiki/BaseSplashActivity)

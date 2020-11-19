@@ -1,3 +1,4 @@
+该类是RecyclerView多类型列表项的ViewModel
 ## 创建类继承MultiItemViewModel
 ```java
 public class AdvertItemViewModel extends MultiItemViewModel<MultiLayoutViewModel> {

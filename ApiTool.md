@@ -1,3 +1,4 @@
+该类用于实现网络的请求与响应
 - 常用的写法
 ```java
 ApiTool.get("Index/index") // url可与AppConfig类中的BaseUrl拼接使用，也可以指定完整的url

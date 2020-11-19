@@ -1,3 +1,4 @@
+该类主要用于实现异步加载网络图片
 - DataBinding方式（推荐）
 ```xml
 <?xml version="1.0" encoding="utf-8"?>

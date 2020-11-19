@@ -1,3 +1,4 @@
+该类是RecycleView单类型列表项的ViewModel类
 ## 创建类继承ItemViewModel
 ```java
 public class TabItemViewModel extends ItemViewModel<TabViewModel> { // TabViewModel为Fragment的ViewModel

@@ -1,3 +1,13 @@
 <p align="center">
   <img src="http://www.toocms.com/tab6.png" width="674" height="536" alt="Banner" />
 </p>
+
+## 各层职责以及代表类
+### Model（代表类BaseModel）
+Model层负责数据的存储、操作数据库数据以及I/O，在ViewModel类中调用获取数据
+### View（代表类BaseFragment）
+View层包括Activity、Fragment、Layout（XML），该层不做任何业务逻辑、不涉及操作数据、不处理数据、UI和数据严格的分开
+### ViewModel（代表类BaseViewModel）
+ViewModel层只做和业务逻辑和业务数据相关的事，不做任何和UI、控件相关的事，ViewModel层不会持有任何控件的引用，更不会在ViewModel中通过UI控件的引用去做更新UI的事情，一般通过SingleLiveEvent发送事件更新UI，ViewModel就是专注于业务的逻辑处理，操作的也都是对数据进行操作，这些个数据源绑定在相应的控件上会自动去更改UI
+## 原理
+View层的Fragment通过传入DataBinding和ViewModel两个参数将其绑定，从而实现View中layout与ViewModel的双向绑定

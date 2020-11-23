@@ -1,4 +1,4 @@
-![](http://www.toocms.com/tab6.png)
+![MVVM协同工作流程图](http://www.toocms.com/tab6.png)
 该版本秉承MVVM开发模式，代表类：[BaseModel](https://github.com/toocms-library/tab6/blob/master/tab/src/main/java/com/toocms/tab/base/BaseModel.java)（Model基类）、[BaseFragment](https://github.com/toocms-library/tab6/blob/master/tab/src/main/java/com/toocms/tab/base/BaseFragment.java)（View基类）、[BaseViewModel](https://github.com/toocms-library/tab6/blob/master/tab/src/main/java/com/toocms/tab/base/BaseViewModel.java)（ViewModel基类）
 ### 各类作用域：
 -  BaseModel：主要负责本地数据的存储，基本很少用到

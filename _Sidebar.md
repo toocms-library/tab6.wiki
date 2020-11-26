@@ -13,7 +13,7 @@
 - [ImageLoader](https://github.com/toocms-library/tab6/wiki/ImageLoader)
 - [AndroidUtilCode](https://github.com/Blankj/AndroidUtilCode/blob/master/lib/utilcode/README-CN.md)
 ## 事件类
-- [RxBus]()
+- [RxBus](https://github.com/toocms-library/tab6/wiki/RxBus)
 - [Messenger](https://github.com/toocms-library/tab6/wiki/Messenger)
 ## 控件类
 - [BaseBottomTabSegmentFragment](https://github.com/toocms-library/tab6/wiki/BaseBottomTabSegmentFragment)

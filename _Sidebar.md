@@ -14,7 +14,7 @@
 - [AndroidUtilCode](https://github.com/Blankj/AndroidUtilCode/blob/master/lib/utilcode/README-CN.md)
 ## 事件类
 - [RxBus]()
-- [Messenger]()
+- [Messenger](https://github.com/toocms-library/tab6/wiki/Messenger)
 ## 控件类
 - [BaseBottomTabSegmentFragment](https://github.com/toocms-library/tab6/wiki/BaseBottomTabSegmentFragment)
 - [SmartRefreshLayout](https://github.com/toocms-library/tab6/wiki/SmartRefreshLayout)

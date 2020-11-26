@@ -12,6 +12,9 @@
 - [ApiTool](https://github.com/toocms-library/tab6/wiki/ApiTool)
 - [ImageLoader](https://github.com/toocms-library/tab6/wiki/ImageLoader)
 - [AndroidUtilCode](https://github.com/Blankj/AndroidUtilCode/blob/master/lib/utilcode/README-CN.md)
+## 事件类
+- [RxBus]()
+- [Messenger]()
 ## 控件类
 - [BaseBottomTabSegmentFragment](https://github.com/toocms-library/tab6/wiki/BaseBottomTabSegmentFragment)
 - [SmartRefreshLayout](https://github.com/toocms-library/tab6/wiki/SmartRefreshLayout)

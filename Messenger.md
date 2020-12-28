@@ -1,4 +1,4 @@
-Messenger是一个轻量级全局的消息通信工具，一般情况下用于ViewModel与ViewModel之间的数据交换，可以通过Messenger发送一个实体或一个空消息，将事件从一个ViewModel回调到另一个ViewModel中
+Messenger是一个轻量级全局的消息通信工具，一般情况下用于ViewModel与ViewModel之间的数据交换（Fragment中禁用，会造成多次回调的情况），可以通过Messenger发送一个实体或一个空消息，将事件从一个ViewModel回调到另一个ViewModel中
 - 定义一个静态字符串TOKEN
 ```java
 public static final String TOKEN_REFRESH = "TOKEN_REFRESH";

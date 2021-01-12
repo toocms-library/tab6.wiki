@@ -26,7 +26,7 @@ public class MD5ViewModel extends BaseViewModel { // 不注入
     }
 }
 ```
-- 已注入BaseFragment的生命周期，所以可重写onResume、onDestroy等回调方法（由于是Fragment的生命周期所以onCreate方法不太好用，尽量避免用该方法）
+- 已注入BaseFragment的生命周期，所以可重写onResume、onDestroy等回调方法（由于是Fragment的生命周期所以onCreate方法不太好用，可以使用构造函数代替）
 - 可调用[IBaseAction](https://github.com/toocms-library/tab6/blob/master/tab/src/main/java/com/toocms/tab/base/IBaseAction.java)中的所有方法，如showToast、startFragment等方法，会触发BaseFragment中的方法
 - View事件要用到BindingCommand类，如点击、长按等，在ViewModel中定义该类对象（可多个），然后在布局文件中需要注册点击事件的View中指定该对象即可
 ```java

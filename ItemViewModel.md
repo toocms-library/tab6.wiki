@@ -39,6 +39,7 @@ public class TabViewModel extends BaseViewModel<BaseModel> {
   - lineManagerFactory="@{LineManagers.both()}"  // 无参，默认分割线高度1dp，默认颜色值#F6F4F4
   - lineManagerFactory='@{LineManagers.both(1)}' // 单参数（注意引号），传入分割线高度（单位：dp）、默认颜色值#F6F4F4
   - lineManagerFactory='@{LineManagers.both(1,Color.parseColor("#333333"))}'  // 两参数（注意引号），传入分割线高度（单位：dp）、颜色值
+  - lineManagerFactory="@{LineManagers.both(1,0xFF333333)}"  // 两参数（注意引号），传入分割线高度（单位：dp）、颜色值（上面颜色值的简化写法）
   - 其他划线方法同理
 ```xml
 <?xml version="1.0" encoding="utf-8"?>

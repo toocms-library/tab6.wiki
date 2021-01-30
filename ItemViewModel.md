@@ -36,6 +36,10 @@ public class TabViewModel extends BaseViewModel<BaseModel> {
 - items为列表的数据
 - layoutManagerFactory为RecyclerView的布局管理者，包含linear（线性）、grid（九宫格）、staggeredGrid（瀑布流）
 - lineManagerFactory为RecyclerView的划线管理者，包含both（横竖）、horizontal（横）、vertical（竖）
+  - lineManagerFactory="@{LineManagers.both()}"  // 无参，默认分割线高度1dp，默认颜色值#F6F4F4
+  - lineManagerFactory='@{LineManagers.both(1)}' // 单参数（注意引号），传入分割线高度（单位：dp）、默认颜色值#F6F4F4
+  - lineManagerFactory='@{LineManagers.both(1,Color.parseColor("#333333"))}'  // 两参数（注意引号），传入分割线高度（单位：dp）、颜色值
+  - 其他划线方法同理
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <layout xmlns:android="http://schemas.android.com/apk/res/android">

@@ -3,6 +3,8 @@
 allprojects {
      repositories {
         maven { url "https://jitpack.io" }
+        maven { url 'https://dl.bintray.com/umsdk/release' }
+        maven { url "https://dl.bintray.com/thelasterstar/maven/" }
     }
 }
 ```
@@ -10,6 +12,7 @@ allprojects {
 ```
 android {
     defaultConfig {
+        multiDexEnabled true
         dataBinding { enabled = true }  // 启动DataBinding
     }
     compileOptions {    

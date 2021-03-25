@@ -15,7 +15,9 @@
         items="@{bannerViewModel.bannerItems}"
         onItemClickListener="@{bannerViewModel.onItemClickListener}"
         android:layout_width="match_parent"
-        android:layout_height="200dp"/>
+        android:layout_height="200dp"
+        app:bb_indicatorSelectColor="@color/qmui_config_color_red"
+        app:bb_indicatorUnselectColor="@color/qmui_config_color_pure_black" />
 
     <!-- 指定宽高比例 -->
     <com.toocms.tab.widget.banner.SimpleImageBanner
@@ -24,6 +26,15 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         app:bb_scale="0.8" />
+
+    <!-- 带圆角 -->
+    <com.toocms.tab.widget.banner.RadiusImageBanner
+        items="@{bannerViewModel.bannerItems}"
+        onItemClickListener="@{bannerViewModel.onItemClickListener}"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        app:bb_indicatorSelectColor="@color/qmui_config_color_red"
+        app:bb_indicatorUnselectColor="@color/qmui_config_color_pure_black" />
 </layout>
 ```
 - 代码方式

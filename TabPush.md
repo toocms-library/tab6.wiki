@@ -1,3 +1,22 @@
+### 项目根目录的build.gradle文件配置
+```
+buildscript {
+  repositories {
+    google()
+    jcenter()
+      maven { url 'https://developer.huawei.com/repo/' }
+  }
+}
+```
+```
+allprojects {
+  repositories {
+    google()
+    jcenter()
+    maven { url 'https://developer.huawei.com/repo/' }
+  }
+}
+```
 ### Manifest配置
 - 配置华为、VIVO推送ID，小米、OPPO在AppConfig类中配置，暂未支持魅族
 ```xml

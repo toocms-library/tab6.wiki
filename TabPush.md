@@ -24,7 +24,8 @@ public String getUmengPushSecret() {
 
 @Override
 public void initJarForWeApplication(Application application) {
-  // 注册推送服务，该方法有重载，可继承TooCMSMessageHandler和TooCMSNotificationClickHandler类自定义接收推送消息处理以及点击事件
+  // 注册推送服务
+  // 该方法有重载，可继承TooCMSMessageHandler和TooCMSNotificationClickHandler类自定义接收推送消息处理以及点击事件
   TabPush.getInstance().register();
   // 注册厂商推送
   TabPush.getInstance().registerXiaoMiPush("xxxxxxxxx", "xxxxxxxxx");

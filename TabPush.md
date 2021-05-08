@@ -18,6 +18,12 @@ allprojects {
 }
 ```
 ### Manifest配置
+- 在application标签下增加replace属性
+```xml
+<application
+   tools:replace="android:allowBackup">
+</application>
+```
 - 配置华为、VIVO推送ID，小米、OPPO在AppConfig类中配置，暂未支持魅族
 ```xml
 <!-- 华为推送APPID -->

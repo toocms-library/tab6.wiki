@@ -50,45 +50,25 @@ public String getUmengPushSecret() {
 @Override
 public void initJarForWeApplication(Application application) {
   // 注册推送服务
-  // 该方法有重载，可继承TooCMSMessageHandler和TooCMSNotificationClickHandler类自定义接收推送消息处理以及点击事件
-  TabPush.getInstance().register();
+  // 该方法有重载，可继承UmengMessageHandler类自定义接收推送消息处理
+  TabPush.getInstance().register(new UmengNotificationClickHandler() {
+
+    @Override
+    public void dealWithCustomAction(Context context, UMessage uMessage) {
+      super.dealWithCustomAction(context, uMessage);
+      // 处理自定义推送消息点击事件（重点）
+      Bundle bundle = new Bundle();
+      bundle.putString("111", uMessage.extra.get("111"));
+      bundle.putString("222", uMessage.extra.get("222"));
+      // 此处可根据跳转规则打开指定页面并传参
+      TabPush.getInstance().startFragment(context, PushFgt.class, bundle);
+    }
+  });
   // 注册厂商推送
   TabPush.getInstance().registerXiaoMiPush("xxxxxxxxx", "xxxxxxxxx");
   TabPush.getInstance().registerHuaWeiPush();
   TabPush.getInstance().registerOppoPush("xxxxxxxxx", "xxxxxxxxx");
   TabPush.getInstance().registerVivoPush();
-}
-```
-### 处理推送消息点击事件（重点）
-- 原理：友盟推送来的消息当设备在线时TooCMSNotificationClickHandler会通过Messenger发送消息，当设备离线时TooCMSNotifyClickActivity会调起主Activity并通过Intent传递参数
-- 调用handlerNotifyClick回调，建议在MainFgt（MainActivity的DefaultFirstFragment注解类）中调用
-```Java
-@Override
-protected void onFragmentCreated() {
-  super.onFragmentCreated();
-  // UMessage类中的extra为推送消息的扩展字段
-  TabPush.getInstance().handlerNotifyClick(this, uMessage -> action());
-}
-```
-- 在Loading页以及引导页调用TabPush的startActivity方法用来传递厂商通道的参数
-```Java
-@Override
-protected void onSplashFinished() {
-  // 判断是否为首次打开
-  if (isFirstOpen()) {
-     setIsFirstOpen(false);
-     TabPush.getInstance().startActivity(this, GuideAty.class);
-  } else {
-     TabPush.getInstance().startActivity(this, MainActivity.class);
-  }
-  finish();
-}
-```
-```Java
-@Override
-public void onJumpClick() {
-  TabPush.getInstance().startActivity(this, MainActivity.class);
-  finish();
 }
 ```
 ### 其他用法
